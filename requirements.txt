@@ -1,0 +1,28 @@
+# Web Scraping & Data Collection
+requests
+playwright
+lxml
+trafilatura
+beautifulsoup4
+
+# Feature Engineering & Exploratory Data Analysis 
+scikit-learn
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+notebook
+jupyterlab
+IPython
+statsmodels
+shap
+
+# other
+unidecode
+missingno
+pyarrow
+
+# model
+lightgbm
+catboost
